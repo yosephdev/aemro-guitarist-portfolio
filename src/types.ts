@@ -1,15 +1,19 @@
+export type VideoCategory = 'Mezmur' | 'Instrumentals' | 'Sessions';
+
 export interface VideoItem {
   id: string;
   youtubeId: string;
+  /** English display title */
   title: string;
+  /** Original / Amharic title as published on YouTube */
   amharicTitle?: string;
-  category: 'Protestant Mezmur' | 'Praise & Thanksgiving' | 'Tigrinya Mezmur' | 'Acoustic Sessions' | 'Instrumentals';
-  description: string;
-  duration?: string;
+  category: VideoCategory;
+  description?: string;
+  /** Length in seconds */
+  durationSeconds: number;
+  /** ISO date the video was published on YouTube */
+  publishedAt: string;
   featured?: boolean;
-  publishedYear?: string;
-  tuning?: string;
-  keySignature?: string;
 }
 
 export interface BibleQuote {
