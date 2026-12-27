@@ -73,7 +73,7 @@ export function Footer({ onNavigate }: FooterProps) {
       </div>
 
       <div className="mx-auto mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 max-w-7xl border-t border-white/10 pt-6 text-xs text-stone-400">
-        <div>© 2026 Aemro Fesshaye. Katrineholm, Sweden. “Rejoice in the Lord always” (Phil. 4:4).</div>
+        <div>© {Math.max(2027, new Date().getFullYear())} Aemro Fesshaye. Katrineholm, Sweden. “Rejoice in the Lord always” (Phil. 4:4).</div>
         <div className="flex items-center gap-4">
           <a href="#faith" onClick={() => onNavigate('faith')} className="hover:text-[#e7c881] transition">Bible Quotes</a>
           <a href="#music" onClick={() => onNavigate('music')} className="hover:text-[#e7c881] transition">YouTube Videos</a>
